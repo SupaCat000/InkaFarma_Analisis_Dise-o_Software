@@ -1,2 +1,2 @@
-# InkaFarma_Analisis_Dise-o_Software
+# InkaFarma_Analisis_Diseno_Software
 Trabajo ISIL
